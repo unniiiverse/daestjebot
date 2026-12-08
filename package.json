@@ -10,7 +10,7 @@
     "test": "echo TODO tests ===",
     "lint": "lint-staged",
     "prebuild": "rimraf dist",
-    "build": "tsc"
+    "build": "tsc && tsc-alias"
   },
   "lint-staged": {
     "*.{ts,tsx}": "eslint --fix"
@@ -43,6 +43,7 @@
     "lint-staged": "^17.7.0",
     "nodemon": "^3.1.14",
     "rimraf": "^6.1.4",
+    "tsc-alias": "^1.9.12",
     "tsx": "^4.22.3",
     "typescript": "^5.9.3"
   },
