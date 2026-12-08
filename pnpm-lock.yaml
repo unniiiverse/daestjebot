@@ -206,6 +206,9 @@ importers:
       '@types/ms':
         specifier: ^2.1.0
         version: 2.1.0
+      '@types/node':
+        specifier: ^26.6.11
+        version: 26.6.11
       '@types/node-telegram-bot-api':
         specifier: ^0.64.10
         version: 0.64.15
