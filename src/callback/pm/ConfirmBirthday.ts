@@ -1,8 +1,8 @@
-import { bot } from '~/conf';
-import { messageDTO } from '~/utils/DTOs';
-import { UserModel } from '~/models/UserModel';
-import { PMCallbackList, PMCallbackType, ICommandProps } from '~/types/types';
-import { daysBetween, getUserBirthday, getUTC, wordDeclination } from '~/utils/utils';
+import { bot } from '~/conf.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import { UserModel } from '~/models/UserModel.js';
+import { PMCallbackList, PMCallbackType, ICommandProps } from '~/types/types.js';
+import { daysBetween, getUserBirthday, getUTC, wordDeclination } from '~/utils/utils.js';
 
 
 

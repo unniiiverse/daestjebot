@@ -1,7 +1,7 @@
 import TelegramApi from 'node-telegram-bot-api';
-import env from './utils/env';
+import env from './utils/env.js';
 import { TelegramClient } from 'telegram';
-import { StringSession } from 'telegram/sessions';
+import { StringSession } from 'telegram/sessions/index.js';
 import ms from 'ms';
 
 
@@ -25,7 +25,7 @@ export const client = new TelegramClient(new StringSession(), env('TELEGRAM_API_
 });
 
 export const conf = {
-  superadminId: 1030829551,
+  superadminId: env('SUPERADMIN_ID'),
 
   botId: Number(env('TELEGRAM_BOT_TOKEN').split(':')[0]),
 

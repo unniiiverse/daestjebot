@@ -1,7 +1,7 @@
 import z from 'zod';
-import conf from '~/conf';
-import TUser from '~/types/TUser';
-import { GroupCallbackType, PMCallbackType } from '~/types/types';
+import conf from '~/conf.js';
+import TUser from '~/types/TUser.js';
+import { GroupCallbackType, PMCallbackType } from '~/types/types.js';
 
 
 

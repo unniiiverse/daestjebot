@@ -1,11 +1,11 @@
 import mongoose from 'mongoose';
-import conf, { bot, client, IsDevelopment, IsProduction } from './conf';
-import env from './utils/env';
-import Logger from './services/LoggerService';
-import { getUTC } from './utils/utils';
-import Controller from './controllers/_index';
-import BirthdayNotifyService from './services/BirthdayNotifyService';
-import BotCommands from './utils/bot-commands';
+import conf, { bot, client, IsDevelopment, IsProduction } from './conf.js';
+import env from './utils/env.js';
+import Logger from './services/LoggerService.js';
+import { getUTC } from './utils/utils.js';
+import Controller from './controllers/_index.js';
+import BirthdayNotifyService from './services/BirthdayNotifyService.js';
+import BotCommands from './utils/bot-commands.js';
 
 
 

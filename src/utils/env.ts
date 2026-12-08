@@ -1,6 +1,6 @@
 import z, { ZodError } from 'zod';
 import { config as dotenvCfg } from 'dotenv';
-import { zBoolean } from './utils';
+import { zBoolean } from './utils.js';
 
 
 
@@ -20,6 +20,8 @@ export const EnvConfigSchema = z.object({
   TELEGRAM_API_ID: z.coerce.number().min(0),
   TELEGRAM_API_HASH: z.string().nonempty(),
   TELEGRAM_BOT_TOKEN: z.string().nonempty(),
+
+  SUPERADMIN_ID: z.coerce.number().min(0),
 
   /** Whether is docker environment */
   IS_DOCKER: zBoolean.optional(),

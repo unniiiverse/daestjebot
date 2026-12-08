@@ -1,7 +1,7 @@
-import { ToggleBirthdayNotifyKeyboard } from '~/callback/pm/ToggleBirthdayNotify';
-import { bot } from '~/conf';
-import { ICommandProps } from '~/types/types';
-import { messageDTO } from '~/utils/DTOs';
+import { ToggleBirthdayNotifyKeyboard } from '~/callback/pm/ToggleBirthdayNotify.js';
+import { bot } from '~/conf.js';
+import { ICommandProps } from '~/types/types.js';
+import { messageDTO } from '~/utils/DTOs.js';
 
 
 

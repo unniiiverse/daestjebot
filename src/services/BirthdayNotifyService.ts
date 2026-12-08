@@ -1,12 +1,12 @@
 import { HydratedDocument } from 'mongoose';
 import ms from 'ms';
-import { ChatModel } from '~/models/ChatModel';
-import { UserModel } from '~/models/UserModel';
-import TUser from '~/types/TUser';
-import { escapeHtml, getUTC, randomBetween } from '~/utils/utils';
-import Logger from './LoggerService';
-import { sleep } from 'telegram/Helpers';
-import { bot } from '~/conf';
+import { ChatModel } from '~/models/ChatModel.js';
+import { UserModel } from '~/models/UserModel.js';
+import TUser from '~/types/TUser.js';
+import { escapeHtml, getUTC, randomBetween } from '~/utils/utils.js';
+import Logger from './LoggerService.js';
+import { sleep } from 'telegram/Helpers.js';
+import { bot } from '~/conf.js';
 
 
 

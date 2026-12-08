@@ -1,8 +1,8 @@
 import { Message } from 'node-telegram-bot-api';
-import conf from '~/conf';
-import Logger from '~/services/LoggerService';
-import { messageDTO } from '~/utils/DTOs';
-import getGroup from '~/utils/get-group';
+import conf from '~/conf.js';
+import Logger from '~/services/LoggerService.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import getGroup from '~/utils/get-group.js';
 
 
 

@@ -2,12 +2,11 @@
   "watch": [
     "./src"
   ],
-  "delay": "1000",
   "ext": ".ts",
   "ignore": [
     "node_modules",
     "dist",
     "src/__tests__"
   ],
-  "exec": "npx eslint . --fix && npx tsx ./src/index.ts"
+  "exec": "eslint . --fix && tsx ./src/index.ts"
 }

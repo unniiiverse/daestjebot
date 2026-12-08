@@ -1,10 +1,10 @@
 import { HydratedDocument } from 'mongoose';
-import TUser from '~/types/TUser';
-import { UserModel } from '~/models/UserModel';
+import TUser from '~/types/TUser.js';
+import { UserModel } from '~/models/UserModel.js';
 import { Message, User } from 'node-telegram-bot-api';
-import { messageDTO } from '~/utils/DTOs';
-import Logger from '~/services/LoggerService';
-import { joinString } from './utils';
+import { messageDTO } from '~/utils/DTOs.js';
+import Logger from '~/services/LoggerService.js';
+import { joinString } from './utils.js';
 
 
 

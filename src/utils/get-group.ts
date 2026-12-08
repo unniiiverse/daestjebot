@@ -1,8 +1,8 @@
 import { HydratedDocument } from 'mongoose';
 import { Message } from 'node-telegram-bot-api';
-import { ChatModel } from '~/models/ChatModel';
-import Logger from '~/services/LoggerService';
-import { TGroup } from '~/types/TGroup';
+import { ChatModel } from '~/models/ChatModel.js';
+import Logger from '~/services/LoggerService.js';
+import { TGroup } from '~/types/TGroup.js';
 
 
 

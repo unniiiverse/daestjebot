@@ -1,9 +1,9 @@
-import { bot } from '~/conf';
-import { messageDTO } from '~/utils/DTOs';
-import { ICommandProps } from '~/types/types';
-import { CHECK_isNotAdmin } from '~/utils/check-access';
-import { TogglePublicEveryoneKeyboard } from '~/callback/group/TogglePublicEveryone';
-import getGroup from '~/utils/get-group';
+import { bot } from '~/conf.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import { ICommandProps } from '~/types/types.js';
+import { CHECK_isNotAdmin } from '~/utils/check-access.js';
+import { TogglePublicEveryoneKeyboard } from '~/callback/group/TogglePublicEveryone.js';
+import getGroup from '~/utils/get-group.js';
 
 
 

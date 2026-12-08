@@ -1,7 +1,7 @@
 /** @fileoverview Barreled file for pm callbacks */
 
-import ConfirmBirthday from './ConfirmBirthday';
-import ToggleBirthdayNotify from './ToggleBirthdayNotify';
+import ConfirmBirthday from './ConfirmBirthday.js';
+import ToggleBirthdayNotify from './ToggleBirthdayNotify.js';
 
 
 

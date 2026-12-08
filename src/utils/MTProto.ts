@@ -1,6 +1,6 @@
 import { Api } from 'telegram';
-import { client } from '~/conf';
-import { TParticipantUser } from '~/types/MTProto';
+import { client } from '~/conf.js';
+import { TParticipantUser } from '~/types/MTProto.js';
 
 
 
