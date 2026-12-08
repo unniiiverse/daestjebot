@@ -20,6 +20,7 @@
 .DS_Store
 *.pem
 logs
+.husky
 
 # debug
 npm-debug.log*
@@ -36,10 +37,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-# docker
-.git
-.github
-.husky
-
-.old
