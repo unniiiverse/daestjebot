@@ -1,7 +1,7 @@
-import conf, { bot } from '~/conf';
+import conf, { bot } from '~/conf.js';
 import { Message } from 'node-telegram-bot-api';
-import { messageDTO } from './DTOs';
-import Logger from '~/services/LoggerService';
+import { messageDTO } from './DTOs.js';
+import Logger from '~/services/LoggerService.js';
 
 
 

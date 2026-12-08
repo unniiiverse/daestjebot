@@ -1,7 +1,7 @@
-import { bot } from '~/conf';
-import { messageDTO } from '~/utils/DTOs';
-import { ICommandProps } from '~/types/types';
-import { daysBetween, getUserBirthday, getUTC, joinString, wordDeclination } from '~/utils/utils';
+import { bot } from '~/conf.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import { ICommandProps } from '~/types/types.js';
+import { daysBetween, getUserBirthday, getUTC, joinString, wordDeclination } from '~/utils/utils.js';
 
 
 

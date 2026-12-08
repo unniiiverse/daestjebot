@@ -1,6 +1,6 @@
-import { bot } from '~/conf';
-import { messageDTO } from '~/utils/DTOs';
-import { ICommandProps } from '~/types/types';
+import { bot } from '~/conf.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import { ICommandProps } from '~/types/types.js';
 
 
 

@@ -1,10 +1,10 @@
 import { CallbackQuery } from 'node-telegram-bot-api';
-import getUser from '~/utils/get-user';
-import { messageDTO } from '~/utils/DTOs';
-import Logger from '~/services/LoggerService';
-import { PMCallbackList, PMCallbackType, ICommandProps, GroupCallbackList } from '~/types/types';
-import PMCallback from '~/callback/pm/_index';
-import GroupCallback from '~/callback/group/_index';
+import getUser from '~/utils/get-user.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import Logger from '~/services/LoggerService.js';
+import { PMCallbackList, PMCallbackType, ICommandProps, GroupCallbackList } from '~/types/types.js';
+import PMCallback from '~/callback/pm/_index.js';
+import GroupCallback from '~/callback/group/_index.js';
 
 
 

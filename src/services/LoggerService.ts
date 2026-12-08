@@ -1,8 +1,8 @@
-import conf from '~/conf';
+import conf from '~/conf.js';
 import winston, { format } from 'winston';
 import DailyRotateFile from 'winston-daily-rotate-file';
-import toBytes from '~/utils/to-bytes';
-import { getUTC } from '~/utils/utils';
+import toBytes from '~/utils/to-bytes.js';
+import { getUTC } from '~/utils/utils.js';
 
 
 

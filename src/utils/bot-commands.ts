@@ -1,5 +1,5 @@
 import { BotCommand } from 'node-telegram-bot-api';
-import { bot } from '~/conf';
+import { bot } from '~/conf.js';
 
 
 

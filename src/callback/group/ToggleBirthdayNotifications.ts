@@ -1,9 +1,9 @@
 import { InlineKeyboardButton } from 'node-telegram-bot-api';
-import { bot } from '~/conf';
-import { ICommandProps } from '~/types/types';
-import { CHECK_isNotAdmin } from '~/utils/check-access';
-import getGroup from '~/utils/get-group';
-import { callbackType } from '~/utils/utils';
+import { bot } from '~/conf.js';
+import { ICommandProps } from '~/types/types.js';
+import { CHECK_isNotAdmin } from '~/utils/check-access.js';
+import getGroup from '~/utils/get-group.js';
+import { callbackType } from '~/utils/utils.js';
 
 
 

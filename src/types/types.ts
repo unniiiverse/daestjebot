@@ -1,6 +1,6 @@
 import { HydratedDocument } from 'mongoose';
 import { CallbackQuery, Message } from 'node-telegram-bot-api';
-import TUser from './TUser';
+import TUser from './TUser.js';
 
 
 

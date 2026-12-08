@@ -1,10 +1,10 @@
 import { Message } from 'node-telegram-bot-api';
-import getUser from '~/utils/get-user';
-import { messageDTO } from '~/utils/DTOs';
-import { PMCommandsList, ICommandProps } from '~/types/types';
-import Logger from '~/services/LoggerService';
-import Command from '~/commands/pm/_index';
-import PingPongCommand from '~/commands/PingPong';
+import getUser from '~/utils/get-user.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import { PMCommandsList, ICommandProps } from '~/types/types.js';
+import Logger from '~/services/LoggerService.js';
+import Command from '~/commands/pm/_index.js';
+import PingPongCommand from '~/commands/PingPong.js';
 
 
 

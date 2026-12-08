@@ -1,10 +1,10 @@
 import { Message, User } from 'node-telegram-bot-api';
-import ChatHelpCommand from '~/commands/group/ChatHelp';
-import conf from '~/conf';
-import Logger from '~/services/LoggerService';
-import { ICommandProps } from '~/types/types';
-import { messageDTO } from '~/utils/DTOs';
-import getGroup from '~/utils/get-group';
+import ChatHelpCommand from '~/commands/group/ChatHelp.js';
+import conf from '~/conf.js';
+import Logger from '~/services/LoggerService.js';
+import { ICommandProps } from '~/types/types.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import getGroup from '~/utils/get-group.js';
 
 
 

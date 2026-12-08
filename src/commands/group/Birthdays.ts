@@ -1,9 +1,9 @@
-import { bot } from '~/conf';
-import { messageDTO } from '~/utils/DTOs';
-import { ICommandProps } from '~/types/types';
-import getGroup from '~/utils/get-group';
-import { ToggleBirthdayNotificationsKeyboard } from '~/callback/group/ToggleBirthdayNotifications';
-import { CHECK_isNotAdmin } from '~/utils/check-access';
+import { bot } from '~/conf.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import { ICommandProps } from '~/types/types.js';
+import getGroup from '~/utils/get-group.js';
+import { ToggleBirthdayNotificationsKeyboard } from '~/callback/group/ToggleBirthdayNotifications.js';
+import { CHECK_isNotAdmin } from '~/utils/check-access.js';
 
 
 

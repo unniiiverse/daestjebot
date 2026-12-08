@@ -1,9 +1,9 @@
 /** @fileoverview Barreled file for group commands */
 
-import BirthdaysCommand from './Birthdays';
-import ChatHelpCommand from './ChatHelp';
-import PingEveryoneCommand from './PingEveryone';
-import Pings from './pings.command';
+import BirthdaysCommand from './Birthdays.js';
+import ChatHelpCommand from './ChatHelp.js';
+import PingEveryoneCommand from './PingEveryone.js';
+import Pings from './pings.command.js';
 
 
 

@@ -1,5 +1,5 @@
 import mongoose, { Schema } from 'mongoose';
-import { TGroup } from '~/types/TGroup';
+import { TGroup } from '~/types/TGroup.js';
 
 
 

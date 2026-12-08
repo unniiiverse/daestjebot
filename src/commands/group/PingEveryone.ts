@@ -1,11 +1,11 @@
-import { sleep } from 'telegram/Helpers';
-import conf, { bot } from '~/conf';
-import { ICommandProps } from '~/types/types';
-import { CHECK_isNotAdmin } from '~/utils/check-access';
-import { messageDTO } from '~/utils/DTOs';
-import getGroup from '~/utils/get-group';
-import { getGroupParticipants } from '~/utils/MTProto';
-import { getUTC, randomBetween } from '~/utils/utils';
+import { sleep } from 'telegram/Helpers.js';
+import conf, { bot } from '~/conf.js';
+import { ICommandProps } from '~/types/types.js';
+import { CHECK_isNotAdmin } from '~/utils/check-access.js';
+import { messageDTO } from '~/utils/DTOs.js';
+import getGroup from '~/utils/get-group.js';
+import { getGroupParticipants } from '~/utils/MTProto.js';
+import { getUTC, randomBetween } from '~/utils/utils.js';
 
 
 

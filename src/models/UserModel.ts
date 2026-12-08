@@ -1,5 +1,5 @@
 import mongoose, { Schema } from 'mongoose';
-import TUser from '~/types/TUser';
+import TUser from '~/types/TUser.js';
 
 
 

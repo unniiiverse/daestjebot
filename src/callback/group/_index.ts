@@ -1,7 +1,7 @@
 /** @fileoverview Barreled file for group callbacks */
 
-import ToggleBirthdayNotifications from './ToggleBirthdayNotifications';
-import TogglePublicEveryone from './TogglePublicEveryone';
+import ToggleBirthdayNotifications from './ToggleBirthdayNotifications.js';
+import TogglePublicEveryone from './TogglePublicEveryone.js';
 
 
 

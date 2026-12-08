@@ -1,8 +1,8 @@
-import conf from '~/conf';
+import conf from '~/conf.js';
 import fs from 'fs';
 import path from 'path';
-import Logger from '~/services/LoggerService';
-import { UserModel } from '~/models/UserModel';
+import Logger from '~/services/LoggerService.js';
+import { UserModel } from '~/models/UserModel.js';
 
 
 

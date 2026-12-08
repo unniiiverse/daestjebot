@@ -1,7 +1,7 @@
 import { InlineKeyboardButton } from 'node-telegram-bot-api';
-import { bot } from '~/conf';
-import { ICommandProps } from '~/types/types';
-import { callbackType } from '~/utils/utils';
+import { bot } from '~/conf.js';
+import { ICommandProps } from '~/types/types.js';
+import { callbackType } from '~/utils/utils.js';
 
 
 
