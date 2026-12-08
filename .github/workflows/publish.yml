@@ -24,6 +24,10 @@ env:
 
   SUPERADMIN_ID: ${{ vars.SUPERADMIN_ID }}
 
+permissions:
+  contents: read
+  packages: write
+
 jobs:
   docker:
     name: Build & push Docker image
